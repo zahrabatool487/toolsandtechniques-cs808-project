@@ -1,0 +1,33 @@
+{
+  "raw_orders": 99441,
+  "raw_items": 112650,
+  "input_sha256": {
+    "orders": "295602a419ea2323db7708805a328e7b119ba92fe407a1e08f5c7d8672acd5f8",
+    "items": "38f00b2e2a518cd85a1165aa475bc33fc1734959acdf79823108a8019b196877",
+    "customers": "8eee22d6547004222454447a727f1ce6dd8b92e10981e6297e10249f05c11d29",
+    "sellers": "ed85196ba0c66017438ffd8b6fa644d33a671db08fecfd62eb10ba210c304a4a",
+    "products": "896c352eb4dc9d67139c723d300a89bd32bd1220e7d0f8f0b7f6ab02b24d6883",
+    "payments": "07a1c69acb2272ca5a8c8ef576153f17180afcbecf474ae6f3eca76256261fce",
+    "translation": "893c356fcbc8f3007ebfcd1bf628acc2ea42adb1ee95ca1db5a74a3f20338178"
+  },
+  "status_delivered": 96478,
+  "delivered_with_date": 96470,
+  "post_join": 96470,
+  "dropped_no_items": 0,
+  "post_cleaning": 96470,
+  "final_rows": 96470,
+  "split_summary": {
+    "test": {
+      "rows": 18603,
+      "late_rate": 0.0361
+    },
+    "train": {
+      "rows": 57317,
+      "late_rate": 0.066
+    },
+    "val": {
+      "rows": 20550,
+      "late_rate": 0.1011
+    }
+  }
+}

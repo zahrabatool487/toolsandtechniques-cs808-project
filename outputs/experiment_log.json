@@ -1,0 +1,226 @@
+{
+  "selected_model": "logistic_regression",
+  "runs": [
+    {
+      "timestamp_utc": "2026-12-06T16:52:06+00:00",
+      "model": "majority_baseline",
+      "params": {
+        "constant": null,
+        "random_state": null,
+        "strategy": "prior"
+      },
+      "threshold_rule": "fixed 0.5",
+      "threshold": 0.5,
+      "split_cutoffs": {
+        "train_end": "2018-03-01",
+        "val_end": "2018-06-01"
+      },
+      "split_ranges": {
+        "train": [
+          "2016-09-15 12:16:38",
+          "2018-02-28 23:57:55"
+        ],
+        "val": [
+          "2018-03-01 00:00:00",
+          "2018-05-31 23:51:24"
+        ],
+        "test": [
+          "2018-06-01 00:39:55",
+          "2018-08-29 15:00:37"
+        ]
+      },
+      "rows": {
+        "train": 57317,
+        "val": 20550,
+        "test": 18603
+      },
+      "val_metrics": {
+        "n": 20550,
+        "late_rate": 0.1011,
+        "pr_auc": 0.1011,
+        "roc_auc": 0.5,
+        "threshold": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tn": 18473,
+        "fp": 0,
+        "fn": 2077,
+        "tp": 0
+      },
+      "test_metrics": {
+        "n": 18603,
+        "late_rate": 0.0361,
+        "pr_auc": 0.0361,
+        "roc_auc": 0.5,
+        "threshold": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tn": 17931,
+        "fp": 0,
+        "fn": 672,
+        "tp": 0
+      },
+      "input_data_sha256": "c9ac5c9054faad822c5296e9b59b6cd470fdb3d02465e659d33636f07b4ec650",
+      "seed": 42
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:52:06+00:00",
+      "model": "logistic_regression",
+      "params": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 2000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "threshold_rule": "max F1 on validation",
+      "threshold": 0.11396083019064317,
+      "split_cutoffs": {
+        "train_end": "2018-03-01",
+        "val_end": "2018-06-01"
+      },
+      "split_ranges": {
+        "train": [
+          "2016-09-15 12:16:38",
+          "2018-02-28 23:57:55"
+        ],
+        "val": [
+          "2018-03-01 00:00:00",
+          "2018-05-31 23:51:24"
+        ],
+        "test": [
+          "2018-06-01 00:39:55",
+          "2018-08-29 15:00:37"
+        ]
+      },
+      "rows": {
+        "train": 57317,
+        "val": 20550,
+        "test": 18603
+      },
+      "val_metrics": {
+        "n": 20550,
+        "late_rate": 0.1011,
+        "pr_auc": 0.208,
+        "roc_auc": 0.7005,
+        "threshold": 0.114,
+        "precision": 0.2224,
+        "recall": 0.4352,
+        "f1": 0.2944,
+        "tn": 15312,
+        "fp": 3161,
+        "fn": 1173,
+        "tp": 904
+      },
+      "test_metrics": {
+        "n": 18603,
+        "late_rate": 0.0361,
+        "pr_auc": 0.0583,
+        "roc_auc": 0.6604,
+        "threshold": 0.114,
+        "precision": 0.0556,
+        "recall": 0.3765,
+        "f1": 0.0969,
+        "tn": 13636,
+        "fp": 4295,
+        "fn": 419,
+        "tp": 253
+      },
+      "input_data_sha256": "c9ac5c9054faad822c5296e9b59b6cd470fdb3d02465e659d33636f07b4ec650",
+      "seed": 42
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:52:06+00:00",
+      "model": "hist_gradient_boosting",
+      "params": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 200,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "threshold_rule": "max F1 on validation",
+      "threshold": 0.06852068517240394,
+      "split_cutoffs": {
+        "train_end": "2018-03-01",
+        "val_end": "2018-06-01"
+      },
+      "split_ranges": {
+        "train": [
+          "2016-09-15 12:16:38",
+          "2018-02-28 23:57:55"
+        ],
+        "val": [
+          "2018-03-01 00:00:00",
+          "2018-05-31 23:51:24"
+        ],
+        "test": [
+          "2018-06-01 00:39:55",
+          "2018-08-29 15:00:37"
+        ]
+      },
+      "rows": {
+        "train": 57317,
+        "val": 20550,
+        "test": 18603
+      },
+      "val_metrics": {
+        "n": 20550,
+        "late_rate": 0.1011,
+        "pr_auc": 0.1752,
+        "roc_auc": 0.6608,
+        "threshold": 0.0685,
+        "precision": 0.1661,
+        "recall": 0.5079,
+        "f1": 0.2504,
+        "tn": 13177,
+        "fp": 5296,
+        "fn": 1022,
+        "tp": 1055
+      },
+      "test_metrics": {
+        "n": 18603,
+        "late_rate": 0.0361,
+        "pr_auc": 0.0874,
+        "roc_auc": 0.7421,
+        "threshold": 0.0685,
+        "precision": 0.0858,
+        "recall": 0.5417,
+        "f1": 0.1481,
+        "tn": 14053,
+        "fp": 3878,
+        "fn": 308,
+        "tp": 364
+      },
+      "input_data_sha256": "c9ac5c9054faad822c5296e9b59b6cd470fdb3d02465e659d33636f07b4ec650",
+      "seed": 42
+    }
+  ]
+}

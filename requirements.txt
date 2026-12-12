@@ -1,0 +1,11 @@
+# CS-808 Olist late-delivery project: every library used by src/, tests/ and app.py
+# Tested with Python 3.14.8, pandas 3.1.2, numpy 2.5.5, duckdb 2.0.1, pyarrow 26.0.1,
+# scikit-learn 1.9.1, joblib 1.6.0, streamlit 1.68.0, pytest 9.2.0
+pandas>=2.1          # data frames
+numpy>=1.26          # arrays and numeric work
+duckdb>=1.0          # SQL cleaning and joins (src/prepare.py)
+pyarrow>=15.0        # parquet files for pandas
+scikit-learn>=1.4    # leakage-safe pipeline and models (src/train.py)
+joblib>=1.3          # saving and loading the model bundle
+streamlit>=1.32      # dashboard (app.py)
+pytest>=8.0          # automated tests (tests/)
